@@ -81,7 +81,6 @@ Também possuo interesse em **Linux, sistemas embarcados, hardware, computação
 <img height="50" alt="Linux" src="https://cdn.simpleicons.org/linux" />
 <img height="50" alt="Git" src="https://cdn.simpleicons.org/git" />
 <img height="50" alt="Docker" src="https://cdn.simpleicons.org/docker" />
-<img height="50" alt="AWS" src="https://cdn.simpleicons.org/amazonwebservices" />
 <img height="50" alt="Arduino" src="https://cdn.simpleicons.org/arduino" />
 <img height="50" alt="ESP32" src="https://cdn.simpleicons.org/espressif" />
 <img height="50" alt="LaTeX" src="https://cdn.simpleicons.org/latex" />
